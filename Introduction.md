@@ -2,6 +2,22 @@
 
 The Logic Node Add-On adds a large variety of logic nodes to the UPBGE build of Blender. With these nodes, you will be able to assemble your game logic visually, just like in the Unreal Engine or Armory3D.
 
+# Why use logic nodes when there's logic bricks?
+
+Basically, there's *two* ways to get logic into the Game.
+1) Logic Bricks
+2) Python scripts
+
+Using logic nodes is effectively scripting in python, only visually. They have the advantage of being a lot more versatile than logic bricks. Nodes can be placed freely, trees can be nested and eventually, the code contained by each node will be accessible.
+
+## Some things to consider when adding logic to your game
+
+### Logic bricks are fastest
+This is because they are using Blenders native C++ API, which makes them simply creepy fast. Second fastest is custom python code, logic nodes are the slowest.
+
+### Only execute code when needed
+You always want to avoid the *On Update* node, which basically executes something every frame. Only use this when it's necessary, otherwise try to get some kind of condition. Logic trees can also be linked to every sensor the logic bricks can offer, make good use of that.
+
 # How does it work?
 
 ### Quick explanation
