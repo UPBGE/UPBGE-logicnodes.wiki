@@ -1,0 +1,1 @@
+## Here you can find all the condition nodes that are currently implemented
