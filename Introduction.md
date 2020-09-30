@@ -10,6 +10,6 @@ Each logic node houses some lines of python code. That code is executed when the
 ### A bit more technical explanation
 When pressing "Update Code" in the logic node tree editor, a .py file is generated. The file defines a reference class for each node in a particular order so that every node is executed only when all values needed for it are computed.
 
-Then, a function is called whenever the connected sensor is active, calling the _evaluate()_ function for each node.
+Then, whenever the connected sensor is active, the _evaluate()_ function for each node is called.
 
 This is where the magic happens. The _evaluate()_ function collects all the input values from its sockets before waltzing though the lines of code that make something happen in-game.
