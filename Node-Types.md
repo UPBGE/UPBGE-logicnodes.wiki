@@ -10,9 +10,9 @@ _You can look through all condition nodes [here](https://github.com/IzaZed/Uchro
 ## Parameter Nodes
 
 Most parameter nodes do not need a condition to perform. They are pre-defined calculations or data fetchers.  
-_You can look through all condition nodes [here](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Parameter-Nodes)._
+_You can look through all parameter nodes [here](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Parameter-Nodes)._
 
 ## Action Nodes
 
 These are the nodes that manipulate, generate or remove something within the game. From moving objects to writing save files, these nodes perform a certain action.  
-_You can look through all condition nodes [here](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Action-Nodes)._
+_You can look through all action nodes [here](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Action-Nodes)._
