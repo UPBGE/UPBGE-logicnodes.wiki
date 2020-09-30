@@ -5,7 +5,7 @@ There are 3 basic node types. Every node has one distinct type.
 ## Condition Nodes
 
 These nodes are either conditions themselves (like sensors) or they can act as logic gates.  
-_You can look through all condition nodes here._
+_You can look through all condition nodes [here](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Parameter-Nodes)._
 
 ## Parameter Nodes
 
