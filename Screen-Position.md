@@ -19,4 +19,4 @@ Calculates the position of an object or vector (XYZ) on screen.
 > The X position (left to right) of the object.
 
 - Screen Y
-> The X position (top to bottpm) of the object.
+> The Y position (top to bottpm) of the object.
