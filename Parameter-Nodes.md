@@ -1,3 +1,4 @@
 ## Here you can find all the parameter nodes that are currently implemented
 
 - [Get Child By Name](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Child-By-Name)
+- [Get Object Attribute](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Object-Attribute)
