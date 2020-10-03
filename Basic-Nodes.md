@@ -14,5 +14,5 @@ _You can look through all parameter nodes [here](https://github.com/IzaZed/Uchro
 
 ## Action Nodes
 
-These are the nodes that manipulate, generate or remove something within the game. From moving objects to writing save files, these nodes perform a certain action.  
+These are the nodes that manipulate, generate or remove something in the game. From moving objects to writing save files, these nodes perform a certain action.  
 _You can look through all action nodes [here](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Action-Nodes)._
