@@ -1,6 +1,6 @@
 # Description
 
-Returns the attribute of a python object, if the object has an attribute with the given name. This is generic and may be used with every python object.
+Returns the attribute of a python object, if the object has an attribute with the given name. This is generic and may be used with any python object.
 
 > Category: _Python_
 
