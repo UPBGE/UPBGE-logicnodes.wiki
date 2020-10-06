@@ -4,15 +4,25 @@ Look for an object in the children of another object using the name of the targe
 
 This node is especially useful when a tree is attached to an instanced object, as it can be used together with **Get Owner** to reference only one object.
 
+> Category: _Objects_
+
+---
+
 ## Inputs
 
-- Parent  
+---
+
+- **Parent**  
 > Parent object, this can also be the root of a deeper relationship tree.
 
-- Name  
+- **Name**  
 > Name of the target object. _Note: This uses the object name, not the mesh name!_
+
+---
 
 ## Outputs
 
-- Child
+---
+
+- **Child**
 > The target object, `None` if no object with this name is in the relationship tree.
