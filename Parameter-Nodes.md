@@ -4,3 +4,4 @@
 - [Get Object Attribute](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Object-Attribute)
 - [Screen Position](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Screen-Position)
 - [Get Timescale](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Timescale)
+- [Formatted String](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Formatted-String)
