@@ -1,4 +1,4 @@
-# Description
+### Description
 
 This node can be used to combine values with strings to produce a readable text. It is especially useful for generating messages. Not all of the values have to be used.
 
@@ -13,8 +13,8 @@ This node can be used to combine values with strings to produce a readable text.
 
 ---
 
-## Inputs
----
+### Inputs
+
 > **Format**  
 >-  This will be the generated text.  
 >   Each `{}` fetches one of the following values in the order _ABCD_.
@@ -33,9 +33,7 @@ This node can be used to combine values with strings to produce a readable text.
 
 ---
 
-## Outputs
-
----
+### Outputs
 
 > **String**  
 >- The formatted text with the values inserted.
