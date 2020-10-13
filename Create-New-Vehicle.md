@@ -12,7 +12,7 @@ The wheels must follow a naming convention:
 
 The collider may have any number of wheels. It may also have other children, everything that doesn't have `FWheel` or `RWheel` in its name will be ignored.
 
-The node will return a vehicle constraint which can be used to use or modify the vehicle.
+The node will return a vehicle constraint which can be used to drive the vehicle or modify its attributes.
 
 > Category: _Vehicle_
 
