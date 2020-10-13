@@ -11,5 +11,5 @@ _This node has no inputs._
 ---
 ## Outputs
 ---
-- **Timescale**
-> This is a _float_ value.
+> **Timescale**
+>- This is a _float_ value.
