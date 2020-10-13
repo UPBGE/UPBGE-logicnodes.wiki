@@ -1,4 +1,4 @@
-# Description
+### Description
 
 Get the owner of the logic tree. Any object with the tree attached is considered an "owner". This node can be used to access instanced objects separately.  
 This works more universally than the _Get Object_ node, because it does not look for objects by their name, but gets the owner object by accessing it through the attached logic bricks, which are unique for each object.
@@ -12,15 +12,12 @@ This works more universally than the _Get Object_ node, because it does not look
 > Category: _Objects_
 ---
 
-## Inputs
----
+### Inputs
 _This node has no inputs._  
 
 ---
 
-## Outputs
-
----
+### Outputs
 
 > **Owner Object**  
 >- The object currently executing the tree.
