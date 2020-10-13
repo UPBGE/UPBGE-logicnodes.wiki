@@ -5,7 +5,7 @@ This works more universally than the _Get Object_ node, because it does not look
 
 > Note: If you plan on using logic nodes on instanced objects, USE **THIS** AND THE **GET CHILD BY NAME** node instead of _GET OBJECT_. 
 
-> Example:
+> Example:  
     There's 2 instances of the same object with a logic tree attached in your scene.
     Each instance is running the logic tree, so for each instance, the result of _Get Owner_ will be a different object.
 
