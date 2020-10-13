@@ -18,6 +18,13 @@ This is because they are using Blenders native C++ API, which makes them simply 
 ### Only execute code when needed
 You always want to avoid the *On Update* node, which basically executes something every frame. Only use this when it's necessary, otherwise try to get some kind of condition. Logic trees can also be linked to every sensor the logic bricks can offer, make good use of that.
 
+### Understanding the __main loop__
+The main loop is the most basic calculation the engine has to go through effectively **60 times a second**, keep that in mind. In that loop, every sensor logic brick on every object is checked for its status (whether it is active or not), which is incredibly fast.
+
+If any of these sensors is active, the linked controller will be executed. A controller can be either a logic gate, in which case it fires up the linked actuators, or the can be python controllers, in which case the referenced python code is evaluated.
+
+This is where you need to be careful what you do. You don't want to run a lot of unnecessary code each frame, so put in breaking conditions as often as you can to avoid overhead in the main loop.
+
 # How does it work?
 
 ### Quick explanation
