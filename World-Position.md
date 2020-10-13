@@ -1,4 +1,4 @@
-# Description
+### Description
 
 Gives you the world position of the point in front of the camera at the selected coordinates.
 
@@ -7,8 +7,8 @@ Gives you the world position of the point in front of the camera at the selected
 > Category: _Camera_
 ---
 
-## Inputs
----
+### Inputs
+
 > **Camera**  
 >- The camera from which to calculate. Can be used together with _Active Camera_.
 
@@ -22,9 +22,7 @@ Gives you the world position of the point in front of the camera at the selected
 >- The max distance at which a point can be detected.
 ---
 
-## Outputs
-
----
+### Outputs
 
 > **World Position**  
 >- The world position of the detected point as a `Vector(x, y, z)`.
