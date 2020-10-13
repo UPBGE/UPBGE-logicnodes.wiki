@@ -9,22 +9,22 @@ Gives you the world position of the point in front of the camera at the selected
 
 ## Inputs
 ---
-- **Camera**  
-> The camera from which to calculate. Can be used together with _Active Camera_.
+> **Camera**  
+>- The camera from which to calculate. Can be used together with _Active Camera_.
 
-- **Screen X**  
-> The X position on the screen from 0 to 1.
+> **Screen X**  
+>- The X position on the screen from 0 to 1.
 
-- **Screen Y**  
-> The Y position on the screen from 0 to 1.
+> **Screen Y**  
+>- The Y position on the screen from 0 to 1.
 
-- **Depth**  
-> The max distance at which a point can be detected.
+> **Depth**  
+>- The max distance at which a point can be detected.
 ---
 
 ## Outputs
 
 ---
 
-- **World Position**  
-> The world position of the detected point as a `Vector(x, y, z)`.
+> **World Position**  
+>- The world position of the detected point as a `Vector(x, y, z)`.
