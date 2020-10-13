@@ -6,13 +6,13 @@ Returns the attribute of a python object, if the object has an attribute with th
 ---
 ## Inputs
 ---
-- **Object Instance**
-> Generic python object. Can be anything.
+> **Object Instance**
+>- Generic python object. Can be anything.
 
-- **Attribute**
-> Name of the attribute to look for.
+> **Attribute**
+>- Name of the attribute to look for.
 ---
 ## Outputs
 ---
-- **Value**
-> Attribute value if the object has the requested attribute. Defaults to **None**.
+> **Value**
+>- Attribute value if the object has the requested attribute. Defaults to **None**.
