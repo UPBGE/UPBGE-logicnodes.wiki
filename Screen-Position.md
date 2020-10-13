@@ -1,19 +1,17 @@
-# Description
+## Description
 
 Calculates the position of an object or vector (XYZ) on screen.
 
 > Category: _Scene_
 ---
-## Inputs
----
+### Inputs
 > **Object / Vector 3**
 >- Extracts object's position (which is a vec3) automatically, so both are working fine.
 
 > **Camera**
 >- Screen position is calculated only from this camera. This may be linked to the _Active Camera_ node.
 ---
-## Outputs
----
+### Outputs
 > **Screen X**
 >- The X position (left to right) of the object.
 
