@@ -6,3 +6,4 @@
 - [Get Timescale](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Timescale)
 - [Formatted String](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Formatted-String)
 - [World Position](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/World-Position)
+- [Get Owner](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Owner)
