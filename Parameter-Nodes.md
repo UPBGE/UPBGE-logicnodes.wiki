@@ -8,3 +8,5 @@
 - [World Position](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/World-Position)
 - [Get Owner](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Owner)
 - [Get VSync](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-VSync)
+- [Get Fullscreen](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Fullscreen)
+- [Get Resolution](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Resolution)
