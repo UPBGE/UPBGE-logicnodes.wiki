@@ -12,11 +12,11 @@ This node is especially useful when a tree is attached to an instanced object, a
 
 ---
 
-- **Parent**  
-> Parent object, this can also be the root of a deeper relationship tree.
+> **Parent**  
+>- Parent object, this can also be the root of a deeper relationship tree.
 
-- **Name**  
-> Name of the target object. _Note: This uses the object name, not the mesh name!_
+> **Name**  
+>- Name of the target object. _Note: This uses the object name, not the mesh name!_
 
 ---
 
@@ -24,5 +24,5 @@ This node is especially useful when a tree is attached to an instanced object, a
 
 ---
 
-- **Child**
-> The target object, `None` if no object with this name is in the relationship tree.
+> **Child**
+>- The target object, `None` if no object with this name is in the relationship tree.
