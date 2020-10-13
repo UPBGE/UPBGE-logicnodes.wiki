@@ -1,6 +1,6 @@
 ## Description
 
-Calculates the position of an object or vector (XYZ) on screen.
+Calculates the position of an object or `Vector (x, y, z)` on screen.
 
 > Category: _Scene_
 ---
