@@ -15,4 +15,4 @@ _This node has no inputs._
 ### Outputs
 
 > **Mode**  
->- `True` if usinng VSync.
+>- `True` if using VSync.
