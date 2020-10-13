@@ -1,4 +1,4 @@
-# Description
+### Description
 
 Look for an object in the children of another object using the name of the target. This is using a recursive strategy, meaning you can find objects further down in the hierarchy as well.
 
@@ -8,9 +8,7 @@ This node is especially useful when a tree is attached to an instanced object, a
 
 ---
 
-## Inputs
-
----
+### Inputs
 
 > **Parent**  
 >- Parent object, this can also be the root of a deeper relationship tree.
@@ -20,9 +18,7 @@ This node is especially useful when a tree is attached to an instanced object, a
 
 ---
 
-## Outputs
-
----
+### Outputs
 
 > **Child**
 >- The target object, `None` if no object with this name is in the relationship tree.
