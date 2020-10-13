@@ -15,4 +15,4 @@ Returns the attribute of a python object, if the object has an attribute with th
 ## Outputs
 ---
 > **Value**
->- Attribute value if the object has the requested attribute. Defaults to **None**.
+>- Attribute value if the object has the requested attribute. Defaults to `None`.
