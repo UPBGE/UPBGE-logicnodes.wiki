@@ -7,7 +7,7 @@ This works more universally than the _Get Object_ node, because it does not look
 
 > Example:
     There's 2 instances of the same object with a logic tree attached in your scene.
-    Each instance is running the logic tree, so for each instance, the result of _Get Owner_ will be their origin object.
+    Each instance is running the logic tree, so for each instance, the result of _Get Owner_ will be a different object.
 
 > Category: _Objects_
 ---
