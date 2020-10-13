@@ -15,21 +15,21 @@ This node can be used to combine values with strings to produce a readable text.
 
 ## Inputs
 ---
-- **Format**  
-> This will be the generated text.  
->  Each `{}` fetches one of the following values in the order _ABCD_.
+> **Format**  
+>-  This will be the generated text.  
+>   Each `{}` fetches one of the following values in the order _ABCD_.
 
-- **A**  
-> This value will be inserted instead of the first `{}` in the generated text.
+> **A**  
+>- This value will be inserted instead of the first `{}` in the generated text.
 
-- **B**  
-> This value will be inserted instead of the second `{}` in the generated text.
+> **B**  
+>- This value will be inserted instead of the second `{}` in the generated text.
 
-- **C**  
-> This value will be inserted instead of the third `{}` in the generated text.
+> **C**  
+>- This value will be inserted instead of the third `{}` in the generated text.
 
-- **D**  
-> This value will be inserted instead of the fourth `{}` in the generated text.
+> **D**  
+>- This value will be inserted instead of the fourth `{}` in the generated text.
 
 ---
 
@@ -37,5 +37,5 @@ This node can be used to combine values with strings to produce a readable text.
 
 ---
 
-- **String**  
-> The formatted text with the values inserted.
+> **String**  
+>- The formatted text with the values inserted.
