@@ -30,7 +30,7 @@ Once you've done that, all that's left is to apply the tree to an object. Logic 
 
 _Example: If you attached this tree to 4 objects and pressed the key ONCE, the message would be printed 4 times, once for each object._
 
-To apply a tree to the default cube (yes, the default cube, I sure hope you didn't delete that!) simply select it and press **Apply to selected** in the logic tree editor under the **Item** tab. _Careful: trees can be applied to multiple objects at once!_
+To apply a tree to a cube, first add a cube, select it and press **Apply to selected** in the logic tree editor under the **Item** tab. _Careful: trees can be applied to multiple objects at once!_
 
 ## System Console
 
