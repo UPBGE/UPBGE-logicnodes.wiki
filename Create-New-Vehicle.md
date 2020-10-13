@@ -43,7 +43,7 @@ The node will return a vehicle constraint which can be used to use or modify the
 ### Outputs
 
 > **Done**  
->- The done socket for this node.
+>- True if the node performed successfully.
 
 > **Vehicle Constraint**  
 >- The vehicle constraint.
