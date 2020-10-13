@@ -1,0 +1,49 @@
+### Description
+
+Attaches a vehicle constraint to an object. This object will become the collider for the vehicle.  
+
+**Careful:** This node needs a specific object setup to work correctly.
+Of course, there must be the collider object. This will be the object executing the tree.  
+Parented directly to this collider must be all the wheels.  
+
+The wheels must follow a naming convention:  
+- If `FWheel` appears somewhere in the wheels name, it will be a front mounted wheel.  
+- If `RWheel` appears somewhere in the wheels name, it will be a rear mounted wheel.  
+
+The collider may have any number of wheels. It may also have other children, everything that doesn't have `FWheel` or `RWheel` in its name will be ignored.
+
+The node will return a vehicle constraint which can be used to use or modify the vehicle.
+
+> Category: _Vehicle_
+
+---
+
+### Inputs
+
+> **Condition**  
+>- The condition for this node.
+
+> **Car**  
+>- The collider object.
+
+> **Suspension**  
+>- The height of the suspension. Higher Values will make the vehicle sit higher.
+
+> **Stiffness**  
+>- This value will determine how much the vehicle will "wiggle" when receiving force.
+
+> **Damping**  
+>- The rate at which suspension will subside.
+
+> **Friction**  
+>- The grip of the wheel. Pavement would be a higher value than mud.
+
+---
+
+### Outputs
+
+> **Done**  
+>- The done socket for this node.
+
+> **Vehicle Constraint**  
+>- The vehicle constraint.
