@@ -33,7 +33,7 @@ The node will return a vehicle constraint which can be used to drive the vehicle
 >- This value will determine how much the vehicle will "wiggle" when receiving force.
 
 > **Damping**  
->- The rate at which suspension will subside.
+>- The rate at which suspension activity will subside.
 
 > **Friction**  
 >- The grip of the wheel. Pavement would be a higher value than mud.
@@ -43,7 +43,7 @@ The node will return a vehicle constraint which can be used to drive the vehicle
 ### Outputs
 
 > **Done**  
->- True if the node performed successfully.
+>- `True` if the node performed successfully.
 
 > **Vehicle Constraint**  
 >- The vehicle constraint.
