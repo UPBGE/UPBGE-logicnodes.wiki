@@ -12,9 +12,13 @@ The wheels must follow a naming convention:
 
 Don't worry, the wheels will be mounted in the position they are placed at, but the difference is that vehicle control nodes can be targeted to either front, rear or all wheels, which are accessed differently.
 
-The collider may have any number of wheels. It may also have other children, everything that doesn't have `FWheel` or `RWheel` in its name will be ignored.
+The collider may have any number of wheels. It may also have other children, as everything that doesn't have `FWheel` or `RWheel` in its name will be ignored.
 
-The node will return a vehicle constraint which can be used to drive the vehicle or modify its attributes.
+The node will return a vehicle constraint which can be used to drive the vehicle or modify its attributes. This constraint will also be automatically saved to the collider object and can be accessed via:
+```python
+# obj is the collider object
+vehicle_constraint = obj['_vconst']
+```
 
 > Category: _Vehicle_
 
@@ -29,7 +33,7 @@ The node will return a vehicle constraint which can be used to drive the vehicle
 >- The collider object.
 
 > **Suspension**  
->- The height of the suspension. Higher Values will make the vehicle sit higher.
+>- The height of the suspension.
 
 > **Stiffness**  
 >- This value will determine how much the vehicle will "wiggle" when receiving force.
