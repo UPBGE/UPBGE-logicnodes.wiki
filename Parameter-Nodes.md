@@ -4,9 +4,15 @@
 - [Screen Position](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Screen-Position)
 - [World Position](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/World-Position)
 
+### Materials
+- [Get Node Input Value](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Node-Input-Value)
+
 ### Objects
 - [Get Child By Name](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Child-By-Name)
 - [Get Owner](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Owner)
+
+### Properties
+- [Get Property](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Property)
 
 ### Python
 - [Get Object Attribute](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Object-Attribute)
