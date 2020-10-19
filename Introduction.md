@@ -4,11 +4,13 @@ The Logic Node Add-On adds a large variety of logic nodes to the UPBGE build of 
 
 # Why use logic nodes when there's logic bricks?
 
-Basically, there's *two* ways to get logic into the Game.
+Basically, there's *two* ways to get logic into your game.
 1) Logic Bricks
-2) Python scripts
+2) Python scripts.
 
-Using logic nodes is effectively scripting in python, only visually. They have the advantage of being a lot more versatile than logic bricks. Nodes can be placed freely, trees can be nested and eventually, the code contained by each node will be accessible.
+That's it.
+
+Using the addon's logic nodes is effectively scripting in python, only visually (more on that below). They have the advantage of being a lot more versatile than logic bricks. Nodes can be placed freely, trees can be nested and eventually, the code contained by each node will be accessible.
 
 ## Some things to consider when adding logic to your game
 
