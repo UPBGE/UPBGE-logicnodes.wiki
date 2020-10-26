@@ -6,6 +6,7 @@
 
 ### Materials
 - [Get Node Input Value](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Node-Input-Value)
+- [Get Node](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Node)
 
 ### Objects
 - [Get Child By Name](https://github.com/IzaZed/Uchronian-Logic-UPBGE-Logic-Nodes/wiki/Get-Child-By-Name)
