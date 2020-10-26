@@ -16,9 +16,6 @@ Get the current default value from a node input in a shader tree that is applied
 > **Node Name**
 >- Unique name of the node. Not the label.
 
-> **Object**
->- Material must be applied to this object.
-
 > **Input**
 >- Inputs start at index 0 from the top. _Note: If you want the 3rd socket from the top, you'd look for index 2_
 
