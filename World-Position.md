@@ -4,7 +4,7 @@ Gives you the world position of the point in front of the camera at the selected
 
 > Note: (0, 0) is the top left corner, (1, 1) is the bottom right corner.
 
-> Category: _Camera_
+> Category: _Scene > Camera_
 ---
 
 ### Inputs
