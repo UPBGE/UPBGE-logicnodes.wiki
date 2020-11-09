@@ -2,7 +2,7 @@
 
 Get a game property from an object.
 
-> Category: _Properties_
+> Category: _Objects > Properties_
 
 ---
 
