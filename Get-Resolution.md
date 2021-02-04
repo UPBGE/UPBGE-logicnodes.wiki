@@ -1,8 +1,8 @@
+> Category: _Window_
+
 ### Description
 
 Returns the currently used resolution.
-
-> Category: _Window_
 
 ---
 
