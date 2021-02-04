@@ -1,3 +1,5 @@
+> Category: _Vehicle_
+
 ### Description
 
 Attaches a vehicle constraint to an object. This object will become the collider for the vehicle.  
@@ -19,8 +21,6 @@ The node will return a vehicle constraint which can be used to drive the vehicle
 # obj is the collider object
 vehicle_constraint = obj['_vconst']
 ```
-
-> Category: _Vehicle_
 
 ---
 
