@@ -1,3 +1,5 @@
+> Category: _Values_
+
 ### Description
 
 This node can be used to combine values with strings to produce a readable text. It is especially useful for generating messages. Not all of the values have to be used.
@@ -8,8 +10,6 @@ This node can be used to combine values with strings to produce a readable text.
   The format `{}{}` would produce the message `HelloWorld`.  
   The format `{} {}` would produce `Hello World`.  
   The format `{} You` would produce `Hello You`.  
-
-> Category: _Values_
 
 ---
 
