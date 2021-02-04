@@ -1,8 +1,9 @@
+> Category: _Python_
+
 ### Description
 
 Returns the attribute of a python object, if the object has an attribute with the given name. This is generic and may be used with any python object.
 
-> Category: _Python_
 ---
 ### Inputs
 > **Object Instance**
