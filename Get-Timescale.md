@@ -2,7 +2,7 @@
 
 ### Description
 
-Returns the timescale the current scene is using.
+Retrieve the Timescale of the currently running scene (defaul = 1.0).
 
 ---
 ### Inputs
