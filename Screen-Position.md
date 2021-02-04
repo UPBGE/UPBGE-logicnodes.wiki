@@ -1,8 +1,8 @@
+> Category: _Scene > Camera_
+
 ## Description
 
 Calculates the position of an object or `Vector(x, y, z)` on screen.
-
-> Category: _Scene > Camera_
 ---
 ### Inputs
 > **Object / Vector 3**
