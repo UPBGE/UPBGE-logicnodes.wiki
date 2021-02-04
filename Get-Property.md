@@ -1,8 +1,8 @@
+> Category: _Objects > Properties_
+
 ### Description
 
 Get a game property from an object.
-
-> Category: _Objects > Properties_
 
 ---
 
