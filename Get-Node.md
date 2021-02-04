@@ -1,8 +1,9 @@
+> Category: _Materials_
+
 ### Description
 
 Get a node in a shader tree that is applied to an object. The node name refers to the unique name, not the label.
 
-> Category: _Materials_
 ---
 
 ### Inputs
