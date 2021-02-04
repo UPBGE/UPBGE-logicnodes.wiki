@@ -1,8 +1,8 @@
+> Category: _Window_
+
 ### Description
 
 Returns if the current runtime is using VSync.
-
-> Category: _Window_
 
 ---
 
