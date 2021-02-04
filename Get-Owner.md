@@ -1,3 +1,5 @@
+> Category: _Objects_
+
 ### Description
 
 Get the owner of the logic tree. Any object with the tree attached is considered an "owner". This node can be used to access instanced objects separately.  
@@ -9,7 +11,6 @@ This works more universally than the _Get Object_ node, because it does not look
     There's 2 instances of the same object with a logic tree attached in your scene.
     Each instance is running the logic tree, so for each instance, the result of _Get Owner_ will be a different object.
 
-> Category: _Objects_
 ---
 
 ### Inputs
