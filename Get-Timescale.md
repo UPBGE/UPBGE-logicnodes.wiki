@@ -1,8 +1,9 @@
+> Category: _Scene_
+
 ### Description
 
 Returns the timescale the current scene is using.
 
-> Category: _Scene_
 ---
 ### Inputs
 
