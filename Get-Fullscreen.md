@@ -1,8 +1,8 @@
+> Category: _Window_
+
 ### Description
 
 Returns if the current runtime is running in fullscreen.
-
-> Category: _Window_
 
 ---
 
