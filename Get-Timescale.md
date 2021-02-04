@@ -2,7 +2,7 @@
 
 ### Description
 
-Retrieve the Timescale of the currently running scene (defaul = 1.0).
+Retrieve the Timescale of the currently running scene (default = 1.0).
 
 ---
 ### Inputs
