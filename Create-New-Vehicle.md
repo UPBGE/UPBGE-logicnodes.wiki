@@ -4,7 +4,7 @@
 
 Attaches a vehicle constraint to an object. This object will become the collider for the vehicle.  
 
-**Careful:** This node needs a specific object setup to work correctly.
+**Careful:** This node needs a specific object setup to work correctly. A vehicle needs to be ceated **only once**, otherwise the vehicle control nodes won't be able to address the correct constraint.
 Of course, there must be the collider object. This will be the object executing the tree.  
 Parented directly to this collider must be all the wheels.  
 
